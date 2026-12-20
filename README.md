@@ -13,10 +13,7 @@ The project shows database design (primary keys, foreign keys, constraints) toge
 - One user can book the same event more than once, and one event can be booked by many users.
 - Roles and booking statuses use CHECK constraints, so only the allowed values can be saved.
 - When a booking is confirmed, the seats are taken from the event automatically. If there are not enough seats, the booking is rejected.
-- When a booking is cancelled, the seats go back to the event. The booking stays in the table as history.
-- A booking keeps its total price as it was on the day of booking. A later price change does not change old bookings.
 - The available seats of an event always stay between zero and the total seats.
-- An organizer cannot book tickets for their own event.
 - Every table has `created_at` and `updated_at` timestamps that fill in automatically.
 
 ---
