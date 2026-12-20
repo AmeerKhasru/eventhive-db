@@ -145,7 +145,7 @@ The result is sorted by revenue (highest first), then by event ID.
 ---
 
 ## Viva Video
-(My video link- bananur por ekhane dibo)
+https://drive.google.com/drive/folders/1vPWjOpWaic7_qSQolMZzrWpf98g6GCWy
 
 ---
 
